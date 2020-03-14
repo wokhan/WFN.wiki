@@ -20,4 +20,4 @@ This means that many 'advanced' features firewall products often boast with, can
 
 
 ## FAQ
-For frequently asked questions see here: [FAQ](./FAQ.md)
+For frequently asked questions see here: [FAQ](https://github.com/wokhansoft/WFN/wiki/FAQ)
