@@ -1,3 +1,7 @@
+## Download
+
+Downlaod WFN releases here: [Click here](https://github.com/wokhan/WFN/releases)
+
 ## Setup
 *Windows Firewall Notifier* does not require to be "installed", but rather unzipped and optionally activated if you want to use the outbound connection notifications (it must then be placed in a shared folder, like Program Files or alike). NOTE: Currently WFN writes its logfile to this directory, so the directory has to be writable. Program Files often isn't...!  
 If you want to enable the notifications, please launch the *WFN.exe* component, and then go to Notifications Options menu entry.  
@@ -13,3 +17,7 @@ Please disable the notifications first through the corresponding menu; you can t
 ## What WFN is *not*
 WFN is not a full-featured firewall, but an extension build upon the Windows Filtering Platform (WFP). Basically, it enhances the Windows Firewall. The goal is to keep WFN as light-weight as possible, and to keep system resource usage down as much as possible.  
 This means that many 'advanced' features firewall products often boast with, cannot be offered by WFN. Additionally, the way WFN attaches to WFP means there are certain limitations that are important to note. For one, WFN cannot suspend a program so that an "Allow" rule can be created before the connection gets blocked: the Windows Firewall first blocks the connection attempt, and only then does WFN active. This means you'll have to retry the connection after making the rule.
+
+
+## FAQ
+For frequently asked questions see here: [[FAQ.md]]
