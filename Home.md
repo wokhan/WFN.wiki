@@ -1,6 +1,6 @@
 ## Download
 
-Downlaod WFN releases here: [Click here](https://github.com/wokhan/WFN/releases)
+Downlaod WFN releases here: [Releases](https://github.com/wokhan/WFN/releases)
 
 ## Setup
 *Windows Firewall Notifier* does not require to be "installed", but rather unzipped and optionally activated if you want to use the outbound connection notifications (it must then be placed in a shared folder, like Program Files or alike). NOTE: Currently WFN writes its logfile to this directory, so the directory has to be writable. Program Files often isn't...!  
@@ -20,4 +20,4 @@ This means that many 'advanced' features firewall products often boast with, can
 
 
 ## FAQ
-For frequently asked questions see here: [[FAQ.md]]
+For frequently asked questions see here: [FAQ](FAQ.md)
