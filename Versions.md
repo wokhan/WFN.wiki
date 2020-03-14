@@ -18,6 +18,10 @@
 * New buttton layout and defaults
 * Allow/Block rules are working again
 
+**Logging**
+* Using now the log4net logging framework which allows logging into a rolling file appender, limiting the file size
+* It can now also be configured in WFN.config.log4net by a user
+
 ## Update 6 (Version 2020.01-u6)
 
 **Notifier**
