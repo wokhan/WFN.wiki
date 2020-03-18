@@ -9,7 +9,8 @@ If not, no change will be made to your system and you can use it as a "portable"
 
 ## Usage
 Simply unzip and launch *WFN.exe* to have an overview of the currently open connections, to access the Windows firewall log (if enabled) and go through the existing rules.  
-*Notifier.exe* and *RuleManager.exe* are not meant to be used directly.  
+
+*Notifier.exe* can also be started stand-alone and shows notifications if the windows firewall blocks an outgoing connection. In addition a connection can be allowed or blocked by creating a rule in the windows firewall based on the selected *advanced rule settings*.
 
 ## Removal
 Please disable the notifications first through the corresponding menu; you can then safely manually delete the WFN files.  
